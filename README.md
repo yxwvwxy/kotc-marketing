@@ -21,7 +21,7 @@ Posted every morning for yesterday's Meta app install campaigns, followed by a l
 
 [MCAT App Campaign Performance Dashboard Demo](https://lookerstudio.google.com/reporting/41c3492f-5bfd-42f8-bf50-79a8c8802ca2) (Looker Studio, sample data)
 
-Every number is simulated: one month of about $350k spend across Facebook, TikTok, Google Search Ads and Apple Search Ads, compared with the previous period.
+Every number is simulated: one month of about $411k spend and 150k installs across Facebook, TikTok, Google Search Ads and Apple Search Ads, compared with the previous period.
 
 **Overview**: ten key metrics with the change vs. the previous period, and the daily cost trend.
 
